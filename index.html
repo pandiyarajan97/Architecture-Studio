@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>System Design &amp; DSA Studio — Scratch to Expert</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-badge">SYS + DSA</span>
+        <h1>Architecture Studio</h1>
+        <p class="muted">Scratch to Staff Engineer</p>
+      </div>
+
+      <div class="progress-card">
+        <div class="progress-head">
+          <span>Mastery Progress</span>
+          <strong id="progress-pct">0%</strong>
+        </div>
+        <div class="progress-track">
+          <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <nav class="nav-group">
+        <div class="nav-label">Mode</div>
+        <button class="nav-btn active" data-view="curriculum">System Design (L1 → L6)</button>
+        <button class="nav-btn" data-view="dsa">DSA Interactive Lab (14 Engines)</button>
+        <button class="nav-btn" data-view="arch">End-to-End Architecture Sim</button>
+        <button class="nav-btn" data-view="cap">CAP, Quorum &amp; Capacity Lab</button>
+      </nav>
+
+      <div id="sidebar-list" class="sidebar-list"></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <span id="topbar-eyebrow" class="eyebrow">LEVEL 1 · SCRATCH</span>
+          <h2 id="topbar-title">Networking, DNS, HTTP &amp; Single-Server Anatomy</h2>
+        </div>
+        <div class="topbar-actions">
+          <button id="btn-mark-complete" class="btn btn-outline">Mark Complete</button>
+          <button id="btn-reset-progress" class="btn btn-ghost">Reset</button>
+        </div>
+      </header>
+
+      <section id="view-curriculum" class="view active"></section>
+      <section id="view-dsa" class="view"></section>
+      <section id="view-arch" class="view"></section>
+      <section id="view-cap" class="view"></section>
+    </main>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
