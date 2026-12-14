@@ -26,7 +26,7 @@ An interactive, zero-dependency **HTML + CSS + ES Module JavaScript** platform f
 ## Quick Start
 
 ```bash
-cd /Users/pandiyarajanss/Documents/system-design-dsa-studio
+cd /system-design-dsa-studio
 
 # Run automated unit tests for all DSA & simulator engines
 npm test
